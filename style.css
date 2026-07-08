@@ -93,3 +93,52 @@ section {
 footer {
     text-align: left;
 }
+
+@media (min-width: 1024px) {
+    header{
+        padding: 30px;
+    }
+    .titulo {
+        display: flex;
+        flex-direction: row;
+        font-size: 120%;
+        gap: 30px;
+    }
+
+    main {
+        gap: 60px;
+    }
+    
+    nav {
+        background-color: #8f8f8f;
+        padding: 30px;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+    nav a {
+        font-size: 200%;
+    }
+    .opcoes {
+        gap: 40px;
+    }
+
+    .cards{
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+    .card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+    }
+    .card img {
+        width: 30%;
+    }
+
+    footer {
+        font-size: 20px;
+    }
+}
