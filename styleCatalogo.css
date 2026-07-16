@@ -1,0 +1,49 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    gap: 0px;
+}
+a, a:hover, a:visited, a:active {
+    color: black;
+    text-decoration: none;
+}
+body {
+    background-color: rgb(245, 245, 245);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.voltar img { 
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: 50px;
+}
+h1 {
+    align-self: center;
+}
+h2 {
+    margin: 10px;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3%;
+    padding: 2%;
+}
+.card {
+    background-color: #b6b6b6;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5%;
+}
+.card img {
+    width: 90%;
+    border-radius: 5px;
+}
+footer {
+    margin: 5px;
+    text-align: left;
+}
