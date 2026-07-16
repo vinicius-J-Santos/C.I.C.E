@@ -53,6 +53,9 @@ footer {
 body {
     background-color: #b6b6b6;
 }
+body h2 {
+    margin-left: 50px;
+}
 .container {
     height: 500px;
     display: flex;
@@ -72,6 +75,9 @@ body {
     align-items: center;
     justify-content: flex-start;
     padding: 20px;
+}
+.card h2 {
+    margin: 0px;
 }
 .card img {
     width: 350px;
