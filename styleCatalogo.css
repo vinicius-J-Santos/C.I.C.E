@@ -30,6 +30,7 @@ h2 {
     grid-template-columns: 1fr 1fr;
     gap: 3%;
     padding: 2%;
+    margin: 5%;
 }
 .card {
     background-color: #b6b6b6;
@@ -46,4 +47,34 @@ h2 {
 footer {
     margin: 5px;
     text-align: left;
+}
+
+@media (min-width: 1024px) {
+body {
+    background-color: #b6b6b6;
+}
+.container {
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+.container::-webkit-scrollbar {
+    display: none;
+}
+.card {
+    width: 400px;
+    background-color: #929292;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+}
+.card img {
+    width: 350px;
+}
+
 }
